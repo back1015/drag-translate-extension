@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>드래그 한영 번역기 설정</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <main>
+    <h1>Google Cloud Translation 설정</h1>
+    <p>Cloud Translation API가 활성화된 프로젝트의 API 키를 입력하세요.</p>
+    <label for="apiKey">API 키</label>
+    <div class="key-row">
+      <input id="apiKey" type="password" autocomplete="off" placeholder="AIza..." />
+      <button id="toggleKey" class="secondary" type="button">보기</button>
+    </div>
+    <div class="actions">
+      <button id="save" type="button">저장 및 연결 테스트</button>
+      <button id="clear" class="secondary" type="button">키 삭제</button>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <aside>이 방식은 개인 테스트용입니다. 공개 배포 시에는 API 키 보호를 위해 서버 프록시 방식으로 변경해야 합니다.</aside>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>
