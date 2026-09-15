@@ -1,0 +1,3 @@
+interface:
+  display_name: "Chrome Extension Orchestrator"
+  short_description: "Coordinate extension implementation and validation"

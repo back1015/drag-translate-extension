@@ -1,0 +1,3 @@
+interface:
+  display_name: "Chrome Extension Change"
+  short_description: "Implement focused Manifest V3 extension changes"
