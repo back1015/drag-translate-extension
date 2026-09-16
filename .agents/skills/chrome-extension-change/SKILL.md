@@ -24,4 +24,3 @@ Implement the requested change without expanding product scope.
 6. Record non-trivial implementation notes in `_workspace/change_implementer_result.md` with changed files, verification, and remaining risks.
 
 For release-wide work or changes that affect permissions, data transmission, credentials, or store policy, record the affected boundaries in the result and return that the orchestrator must schedule follow-up validation. Do not invoke the orchestrator recursively.
-

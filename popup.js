@@ -1,4 +1,10 @@
-const enabledInput = document.querySelector("#enabled");
-chrome.storage.local.get({ enabled: true }, ({ enabled }) => { enabledInput.checked = enabled; });
-enabledInput.addEventListener("change", () => chrome.storage.local.set({ enabled: enabledInput.checked }));
-document.querySelector("#openOptions").addEventListener("click", () => chrome.runtime.openOptionsPage());
+const enabledInput = document.querySelector('#enabled');
+chrome.storage.local.get({ enabled: true }, ({ enabled }) => {
+  enabledInput.checked = enabled;
+});
+enabledInput.addEventListener('change', () =>
+  chrome.storage.local.set({ enabled: enabledInput.checked }),
+);
+document
+  .querySelector('#openOptions')
+  .addEventListener('click', () => chrome.runtime.openOptionsPage());

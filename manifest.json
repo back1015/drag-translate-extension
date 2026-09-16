@@ -3,12 +3,8 @@
   "name": "드래그 한영 번역기",
   "version": "0.2.0",
   "description": "웹페이지에서 영어 텍스트를 드래그하면 한국어 번역 팝업을 표시합니다.",
-  "permissions": [
-    "storage"
-  ],
-  "host_permissions": [
-    "https://translation.googleapis.com/*"
-  ],
+  "permissions": ["storage"],
+  "host_permissions": ["https://translation.googleapis.com/*"],
   "background": {
     "service_worker": "background.js"
   },
@@ -25,13 +21,8 @@
   "options_page": "options.html",
   "content_scripts": [
     {
-      "matches": [
-        "http://*/*",
-        "https://*/*"
-      ],
-      "js": [
-        "content.js"
-      ],
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
       "run_at": "document_idle"
     }
   ],

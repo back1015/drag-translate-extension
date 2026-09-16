@@ -13,4 +13,5 @@
 트리거: 다중 파일 기능, 보안 강화, API 구조 변경 또는 스토어 출시 준비 요청 시 `chrome-extension-orchestrator` 스킬을 사용한다. 단일 변경은 `chrome-extension-change`, 검토만 요청되면 `chrome-extension-release-check`를 사용한다.
 
 변경 이력:
+
 - 2026-09-15: 현재 드래그 번역 확장 구조와 기존 보안 검토를 기준으로 초기 하네스 구성
